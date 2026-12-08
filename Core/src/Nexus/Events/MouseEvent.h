@@ -52,6 +52,7 @@ namespace Nexus {
 
 	class MouseButtonEvent : public Event
 	{
+	public:
 		int GetMouseButton() const { return m_Button; }
 
 		EVENT_CLASS_CATEGORY(

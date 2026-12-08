@@ -66,9 +66,6 @@ namespace Nexus {
 		glfwSetWindowUserPointer(m_Window, &m_Data);
 		SetVSync(true);
 
-		// set initial clear color once state is valid
-		glClearColor(0.4f, 0.58f, 0.92f, 1.0f);
-
 		// ----------------------------------------
 		// GLFW callacks -> Nexus Event System
 		// ----------------------------------------
@@ -117,6 +114,7 @@ namespace Nexus {
 
 	void Window::OnUpdate()
 	{
+		glClearColor(0.4f, 0.58f, 0.92f, 1.0f);
 		glClear(GL_COLOR_BUFFER_BIT);
 		
 		glfwPollEvents();

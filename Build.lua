@@ -1,4 +1,4 @@
-workspace "Nexus"
+workspace "Nexus-GL"
     architecture "x64"
     configurations { "Debug", "Release" }
     startproject "App"
