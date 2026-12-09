@@ -23,5 +23,3 @@ namespace Nexus {
 	};
 
 }
-
-//TODO: Add layers and layer stack

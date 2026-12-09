@@ -1,4 +1,4 @@
-project "App"
+project "NexusGL-App"
     kind "ConsoleApp"
     language "C++"
     cppdialect "C++20"
@@ -22,11 +22,11 @@ project "App"
     }
 
     links {
-        "Core"
+        "NexusGL-Core"
     }
 
     dependson {
-        "Core"
+        "NexusGL-Core"
     }
 
     filter "configurations:Debug"

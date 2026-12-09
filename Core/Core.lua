@@ -1,4 +1,4 @@
-project "Core"
+project "NexusGL-Core"
     kind "SharedLib"
     language "C++"
     cppdialect "C++20"
@@ -36,11 +36,16 @@ project "Core"
         }
 
     filter "configurations:Debug"
-        defines "CORE_DEBUG"
+        defines "NX_DEBUG"
         runtime "Debug"
         symbols "on"
 
     filter "configurations:Release"
-        defines "CORE_RELEASE"
+        defines "NX_RELEASE"
+        runtime "Release"
+        optimize "on"
+
+    filter "configurations:Dist"
+        defines "NX_DIST"
         runtime "Release"
         optimize "on"
